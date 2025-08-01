@@ -1343,10 +1343,43 @@
           border-color: var(--squid-red);
           color: var(--squid-red);
         }
-    </style>
+    
+.lore-card {
+  background: #fdf6e3 url('https://www.transparenttextures.com/patterns/parchment.png');
+  border: 3px solid #d4af37;
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+  animation: loreGlow 3s ease-in-out infinite;
+}
+
+@keyframes loreGlow {
+  0%,100% { box-shadow: 0 0 15px rgba(255, 215, 0, 0.6); }
+  50% { box-shadow: 0 0 25px rgba(255, 215, 0, 0.9); }
+}
+
+.lore-card h2 {
+  font-family: var(--font-handwritten);
+  font-size: 1.75rem;
+  color: #b45309;
+  border-bottom: 2px solid #d4af37;
+  margin-bottom: 1rem;
+}
+
+.lore-card strong {
+  color: #92400e;
+}
+
+.lore-card p {
+  font-family: var(--font-handwritten);
+  font-size: 1.25rem;
+  line-height: 1.7;
+}
+</style>
 </head>
 <body>
     <div id="root"></div>
+    <script src="https://unpkg.com/react-markdown/umd/react-markdown.min.js"></script>
     <script type="text/babel">
         const { useState, useEffect, useRef } = React;
 
